@@ -53,7 +53,7 @@ export default function App() {
     <main className="page">
       <header>
         <h1>Consommation électrique</h1>
-        <p>Repérez les pics et les coupures anormales avec une Isolation Forest.</p>
+        <p>Repérez les pics et les coupures anormales avec une Isolation Forest V2.</p>
       </header>
 
       <section className="actions">

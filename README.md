@@ -18,4 +18,3 @@ Docker (Desktop ou Engine) avec le plugin compose, Terraform, Git, un compte Git
     cd terraform && terraform init && terraform apply
     docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
     # Jenkins : http://localhost:8080 ; appli déployée par Jenkins : http://localhost:8081
-Voir docs/api-contract.md pour les routes.

@@ -3,9 +3,6 @@
 React (nginx) -> FastAPI -> MySQL, et FastAPI -> service IA (Isolation Forest). Tout est conteneurisé.
 Terraform crée l'infra CI/CD locale (Jenkins + registre d'images), Jenkins construit et déploie. Aucun service payant.
 
-## Prérequis (tous gratuits)
-Docker (Desktop ou Engine) avec le plugin compose, Terraform, Git, un compte GitHub.
-
 ## Lancer l'appli en local (sans Jenkins)
     cp .env.example .env
     docker compose up --build        # http://localhost
